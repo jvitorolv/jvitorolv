@@ -18,6 +18,7 @@ Atualmente, foco meus estudos em **Java, Spring Boot e desenvolvimento Backend**
 Tenho experiência profissional nas áreas de faturamento hospitalar e atendimento, além de formação técnica em Informática.
 
 
+
 ## 🛠️ Tecnologias
 
 <table align="center">
@@ -35,15 +36,11 @@ Tenho experiência profissional nas áreas de faturamento hospitalar e atendimen
       <b>PostgreSQL</b>
     </td>
     <td align="center" width="140">
-      <img src="https://skillicons.dev/icons?i=maven" width="45" /><br>
-      <b>Maven</b>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
       <img src="https://skillicons.dev/icons?i=git" width="45" /><br>
       <b>Git</b>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <img src="https://skillicons.dev/icons?i=github" width="45" /><br>
       <b>GitHub</b>
@@ -56,17 +53,13 @@ Tenho experiência profissional nas áreas de faturamento hospitalar e atendimen
       <img src="https://cdn.simpleicons.org/swagger/85EA2D" width="45" /><br>
       <b>Swagger</b>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <img src="https://skillicons.dev/icons?i=postman" width="45" /><br>
       <b>Postman</b>
     </td>
-    <td></td>
-    <td></td>
-    <td></td>
   </tr>
 </table>
+
 
 
 
