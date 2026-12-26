@@ -73,7 +73,7 @@ Tenho experiência profissional nas áreas de faturamento hospitalar e atendimen
 Projeto de portfólio voltado à pesquisa e comparação de clínicas e exames médicos em Vitória da Conquista.
 
 - Desenvolvimento de API REST com Java e Spring Boot.
-- CRUD de clínicas, exames, médicos e convenios.
+- CRUD de clínicas, exames, médicos, convenios e avaliações.
 - Integração com PostgreSQL e JPA/Hibernate.
 - DTOs, validações e tratamento de exceções.
 - Sistema de avaliações e cálculo de médias.
