@@ -20,9 +20,54 @@ Tenho experiência profissional nas áreas de faturamento hospitalar e atendimen
 
 ## 🛠️ Tecnologias
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,maven,git,github,idea" />
-</p>
+
+## 🛠️ Tecnologias
+
+<table align="center">
+  <tr>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=java" width="45" /><br>
+      <b>Java</b>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=spring" width="45" /><br>
+      <b>Spring Boot</b>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=postgres" width="45" /><br>
+      <b>PostgreSQL</b>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=maven" width="45" /><br>
+      <b>Maven</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=git" width="45" /><br>
+      <b>Git</b>
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=github" width="45" /><br>
+      <b>GitHub</b>
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=idea" width="45" /><br>
+      <b>IntelliJ IDEA</b>
+    </td>
+    <td align="center">
+      <img src="https://cdn.simpleicons.org/swagger/85EA2D" width="45" /><br>
+      <b>Swagger</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=postman" width="45" /><br>
+      <b>Postman</b>
+    </td>
+  </tr>
+</table>
+
 
 ## 🚀 Projeto em destaque
 
