@@ -97,7 +97,3 @@ Projeto de portfólio voltado à pesquisa e comparação de clínicas e exames m
 
 ---
 
-<p align="center">
-  <i>Aprendizado contínuo e evolução constante.</i>
-</p>
-
