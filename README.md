@@ -32,7 +32,6 @@ Tenho experiência profissional nas áreas de faturamento hospitalar e atendimen
     <td align="center" width="110">
       <img src="https://skillicons.dev/icons?i=postgres" width="45" /><br>
       <b>PostgreSQL</b>
-  </tr>
   <tr>
     <td align="center">
       <img src="https://skillicons.dev/icons?i=git" width="45" /><br>
