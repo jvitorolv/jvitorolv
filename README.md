@@ -4,7 +4,7 @@
 <h3 align="center">Estudante de ADS | Desenvolvedor Java Backend</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jvitorolv/">LinkedIn</a> •
+  <a href="https://www.linkedin.com/in/jvitorolv/">LinkedIn</a>
 </p>
 
 ---
