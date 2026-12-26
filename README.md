@@ -17,21 +17,28 @@ Atualmente, foco meus estudos em **Java, Spring Boot e desenvolvimento Backend**
 
 Tenho experiência profissional nas áreas de faturamento hospitalar e atendimento, além de formação técnica em Informática.
 
+
 ## 🛠️ Tecnologias
 
 <table align="center">
   <tr>
-    <td align="center" width="110">
+    <td align="center" width="140">
       <img src="https://skillicons.dev/icons?i=java" width="45" /><br>
       <b>Java</b>
     </td>
-    <td align="center" width="110">
+    <td align="center" width="140">
       <img src="https://skillicons.dev/icons?i=spring" width="45" /><br>
       <b>Spring Boot</b>
     </td>
-    <td align="center" width="110">
+    <td align="center" width="140">
       <img src="https://skillicons.dev/icons?i=postgres" width="45" /><br>
       <b>PostgreSQL</b>
+    </td>
+    <td align="center" width="140">
+      <img src="https://skillicons.dev/icons?i=maven" width="45" /><br>
+      <b>Maven</b>
+    </td>
+  </tr>
   <tr>
     <td align="center">
       <img src="https://skillicons.dev/icons?i=git" width="45" /><br>
@@ -55,11 +62,15 @@ Tenho experiência profissional nas áreas de faturamento hospitalar e atendimen
       <img src="https://skillicons.dev/icons?i=postman" width="45" /><br>
       <b>Postman</b>
     </td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>
 </table>
 
 
-## 🚀 Projeto
+
+## 🚀 Projetos
 
 **MedFácil IA - Em andamento**
 
