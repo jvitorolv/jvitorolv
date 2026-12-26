@@ -67,7 +67,7 @@ Tenho experiência profissional nas áreas de faturamento hospitalar e atendimen
 
 **MedFácil IA - Em andamento**
 
-Projeto de portfólio voltado à pesquisa e comparação de clínicas, especialidades e exames em Vitória da Conquista.
+Projeto de portfólio voltado à pesquisa e comparação de clínicas, especialidades, exames e médicos em Vitória da Conquista.
 
 - Desenvolvimento de API REST com Java e Spring Boot.
 - CRUD de clínicas, exames, médicos, convenios e avaliações.
