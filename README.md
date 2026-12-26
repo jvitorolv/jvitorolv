@@ -1,11 +1,10 @@
 
-<h1 align="center">Olá, eu sou João Vitor Oliveira! 👋</h1>
+<h1 align="center">Olá, eu sou João Vitor Oliveira Santos! 👋</h1>
 
 <h3 align="center">Estudante de ADS | Desenvolvedor Java Backend</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jvitorolv/">LinkedIn</a> •
-  <a href="https://github.com/jvitorolv">GitHub</a>
 </p>
 
 ---
@@ -33,11 +32,6 @@ Tenho experiência profissional nas áreas de faturamento hospitalar e atendimen
     <td align="center" width="110">
       <img src="https://skillicons.dev/icons?i=postgres" width="45" /><br>
       <b>PostgreSQL</b>
-    </td>
-    <td align="center" width="110">
-      <img src="https://skillicons.dev/icons?i=maven" width="45" /><br>
-      <b>Maven</b>
-    </td>
   </tr>
   <tr>
     <td align="center">
