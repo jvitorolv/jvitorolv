@@ -66,7 +66,7 @@ Tenho experiência profissional nas áreas de faturamento hospitalar e atendimen
 </table>
 
 
-## 🚀 Projeto em destaque
+## 🚀 Projeto
 
 **MedFácil IA - Em andamento**
 
