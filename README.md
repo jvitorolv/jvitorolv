@@ -20,9 +20,6 @@ Tenho experiência profissional nas áreas de faturamento hospitalar e atendimen
 
 ## 🛠️ Tecnologias
 
-
-## 🛠️ Tecnologias
-
 <table align="center">
   <tr>
     <td align="center" width="110">
@@ -71,7 +68,7 @@ Tenho experiência profissional nas áreas de faturamento hospitalar e atendimen
 
 ## 🚀 Projeto em destaque
 
-**[MedFácil IA] - Em andamento**
+**MedFácil IA - Em andamento**
 
 Projeto de portfólio voltado à pesquisa e comparação de clínicas e exames médicos em Vitória da Conquista.
 
